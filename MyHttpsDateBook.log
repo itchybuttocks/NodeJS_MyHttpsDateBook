@@ -1,0 +1,51 @@
+2026-12-28|19:25:34 O Main.js:57 startProgram()
+2026-12-28|19:26:10 O Main.js:57 startProgram()
+2026-12-28|19:26:56 O Main.js:57 startProgram()
+2026-12-28|19:26:56 D MyUserAuthentication.js:47 readUserlist()
+2026-12-28|19:26:56 O Main.js:66 starting web-server...
+2026-12-28|19:26:56 D MyWebServer.js:105 startWebServer()
+2026-12-28|19:26:56 D MyWebServer.js:91 init()
+2026-12-28|19:26:56 D MyWebServer.js:93 architecture: x64
+2026-12-28|19:26:56 D MyWebServer.js:96 current directory: /opt/EclipseProjects/ProjectGitHub/workspace/NodeJS/NodeJS_MyHttpsDateBook
+2026-12-28|19:26:56 D MyWebServer.js:111 starting the webserver on port 9031
+2026-12-28|19:26:56 O MyWebServer.js:562 webserver is listening at https://merapi:9031
+2026-12-28|19:27:05 D MyWebServer.js:144 app.get() --> /
+2026-12-28|19:27:05 D MyWebServer.js:688 getCookieValue(MyHttpsDateBook-language)
+2026-12-28|19:27:05 D MyWebServer.js:626 internationalization(es)
+2026-12-28|19:27:05 D MyWebServer.js:633 index: es
+2026-12-28|19:27:05 D MyWebServer.js:688 getCookieValue(MyHttpsDateBook-theme)
+2026-12-28|19:27:09 D MyWebServer.js:365 iCount: 0
+2026-12-28|19:27:09 D MyWebServer.js:368 strUserRole: admin
+2026-12-28|19:27:09 D MyWebServer.js:372 authentication OK
+2026-12-28|19:27:09 D MyWebServer.js:390 serializeUser 1
+2026-12-28|19:27:09 D MyWebServer.js:397 deserializeUser 1
+2026-12-28|19:27:09 D MyWebServer.js:144 app.get() --> /
+2026-12-28|19:27:09 D MyWebServer.js:688 getCookieValue(MyHttpsDateBook-language)
+2026-12-28|19:27:09 D MyWebServer.js:626 internationalization(es)
+2026-12-28|19:27:09 D MyWebServer.js:633 index: es
+2026-12-28|19:27:09 D MyWebServer.js:688 getCookieValue(MyHttpsDateBook-theme)
+2026-12-28|19:27:09 D MyWebServer.js:397 deserializeUser 1
+2026-12-28|19:27:09 D MyWebServer.js:506 eventReloadData
+2026-12-28|19:27:09 D MyWebServer.js:688 getCookieValue(MyHttpsDateBook-language)
+2026-12-28|19:27:09 D MyWebServer.js:626 internationalization(es)
+2026-12-28|19:27:09 D MyWebServer.js:633 index: es
+2026-12-28|19:27:09 D MyDatebook.js:92 showcurrentMonth()
+2026-12-28|19:27:09 D MyDatebook.js:120 showMonth([object Object])
+2026-12-28|19:27:09 D MyDatebook.js:521 readAppointmentFile()
+2026-12-28|19:27:09 D MyDatebook.js:616 reading file 'datebook_2026.json' finished...
+2026-12-28|19:27:28 D MyWebServer.js:528 eventNextMonth
+2026-12-28|19:27:28 D MyWebServer.js:688 getCookieValue(MyHttpsDateBook-language)
+2026-12-28|19:27:28 D MyWebServer.js:626 internationalization(es)
+2026-12-28|19:27:28 D MyWebServer.js:633 index: es
+2026-12-28|19:27:28 D MyDatebook.js:50 nextMonth()
+2026-12-28|19:27:28 D MyDatebook.js:120 showMonth([object Object])
+2026-12-28|19:27:28 D MyDatebook.js:521 readAppointmentFile()
+2026-12-28|19:27:28 D MyDatebook.js:616 reading file 'datebook_2027.json' finished...
+2026-12-28|19:27:29 D MyWebServer.js:517 eventPreviousMonth
+2026-12-28|19:27:29 D MyWebServer.js:688 getCookieValue(MyHttpsDateBook-language)
+2026-12-28|19:27:29 D MyWebServer.js:626 internationalization(es)
+2026-12-28|19:27:29 D MyWebServer.js:633 index: es
+2026-12-28|19:27:29 D MyDatebook.js:71 previousMonth()
+2026-12-28|19:27:29 D MyDatebook.js:120 showMonth([object Object])
+2026-12-28|19:27:29 D MyDatebook.js:521 readAppointmentFile()
+2026-12-28|19:27:29 D MyDatebook.js:616 reading file 'datebook_2026.json' finished...

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <%- include('../partials/head'); %>
+  <script src="js_client/page-system.js"></script>
+</head>
+
+<body onload="pageInit()">
+
+<header>
+  <%- include("../partials/header"); %>
+</header>
+
+<main>
+  <div class="w3-container w3-theme">
+    <h2>System Info</h2>
+    <div>MyHttpsDateBook version 1.0.3</div>
+    <br>
+    <div id="username"></div>
+    <div id="status"></div>
+    <div id="socket-id"></div>         
+    <div id="session_count">...</div>
+    <br>
+    <p>
+    <button type="button" class="w3-button w3-round w3-red" onclick="buttonExit()" title="exit application..."><img src="images/exit.png"/></button>
+    exit application...
+    </p>
+    <p id="data">...</p>
+  </div>
+</main>
+
+<footer>
+    <%- include("../partials/footer"); %>
+</footer>
+
+</body>
+</html>

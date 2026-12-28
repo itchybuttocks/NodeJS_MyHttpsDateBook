@@ -1,0 +1,87 @@
+{
+  "appointment": {
+    "trash_black": [
+      "26.01.2026-->Residual Waste...",
+      "20.03.2026-->Residual Waste...",
+      "19.05.2026-->Residual Waste...",
+      "14.07.2026-->Residual Waste...",
+      "05.08.2026-->Residual Waste...",
+      "08.09.2026-->Residual Waste...",
+      "06.10.2026-->Residual Waste...",
+      "30.11.2026-->Residual Waste...",
+      "28.12.2026-->Residual Waste..."
+    ],
+    "trash_yellow": [
+      "12.01.2026-->Yellow Waste...",
+      "07.03.2026-->Yellow Waste...",
+      "07.04.2026-->Yellow Waste...",
+      "05.05.2026-->Yellow Waste...",
+      "02.06.2026-->Yellow Waste...",
+      "30.06.2026-->Yellow Waste...",
+      "28.07.2026-->Yellow Waste...",
+      "25.08.2026-->Yellow Waste...",
+      "22.09.2026-->Yellow Waste...",
+      "19.10.2026-->Yellow Waste...",
+      "16.11.2026-->Yellow Waste...",
+      "11.12.2026-->Yellow Waste..."
+    ],
+    "trash_brown": [
+      "06.01.2026-->Organic Waste...",
+      "03.02.2026-->Organic Waste...",
+      "03.03.2026-->Organic Waste...",
+      "30.03.2026-->Organic Waste...",
+      "14.04.2026-->Organic Waste...",
+      "12.05.2026-->Organic Waste...",
+      "10.06.2026-->Organic Waste...",
+      "08.07.2026-->Organic Waste...",
+      "05.08.2026-->Organic Waste...",
+      "16.09.2026-->Organic Waste...",
+      "13.10.2026-->Organic Waste...",
+      "10.11.2026-->Organic Waste...",
+      "19.12.2026-->Organic Waste..."
+    ],
+    "trash_blue": [
+      "28.01.2026-->Paper Waste...",
+      "25.02.2026-->Paper Waste...",
+      "24.03.2026-->Paper Waste...",
+      "22.04.2026-->Paper Waste...",
+      "21.05.2026-->Paper Waste...",
+      "18.06.2026-->Paper Waste...",
+      "16.07.2026-->Paper Waste...",
+      "13.08.2026-->Paper Waste...",
+      "10.09.2026-->Paper Waste...",
+      "08.10.2026-->Paper Waste...",
+      "04.11.2026-->Paper Waste...",
+      "02.12.2026-->Paper Waste...",
+      "30.12.2026-->Paper Waste..."
+    ],
+    "trash_red": [
+      "24.03.2026-->Hazardous Waste...",
+      "18.08.2026-->Hazardous Waste..."
+    ],
+    "avantar_red": [
+      "14.01.2026-->Something...",
+      "18.02.2026-->Something..."
+    ],
+    "avantar_green": [
+	  "12.03.2026-->Something...",
+	  "13.07.2026-->Something..."
+	],
+    "info_red": [
+      "15.03.2026-->Something...",
+      "03.06.2026-->Something..."
+    ],
+    "info_blue": [
+      "01.11.2026-->Something...",
+      "02.11.2026-->Something..."
+    ],
+    "info_yellow": [
+	  "10.04.2026-->Something...",
+	  "16.04.2026-->Something..."
+	],
+    "info_green": [
+	  "03.04.2026-->Something...",
+	  "21.04.2026-->Something..."
+	]
+  }
+}

@@ -1,0 +1,17 @@
+[Unit]
+Description = MyHttpsDateBook
+After = network.target
+ 
+[Service]
+Type = simple
+ExecStart = /opt/node-www/MyHttpsDateBook/Main.js
+WorkingDirectory = /opt/node-www/MyHttpsDateBook
+User = root
+Group = root
+Restart = always
+SyslogIdentifier = MyHttpsDateBook.log
+RestartSec = 30
+TimeoutStartSec = infinity
+ 
+[Install]
+WantedBy = multi-user.target
